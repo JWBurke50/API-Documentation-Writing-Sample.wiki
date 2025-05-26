@@ -34,5 +34,6 @@ You can use the balance request to find out the amount of money you have availab
 
 GET operation is only possible for this request.
 end-point for this operation:
+
 {{baseUrl}}/v1/balance
 
